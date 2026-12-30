@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Online Store</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f5f2;
+      color: #222;
+    }
+
+    header {
+      background: #171717;
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+
+    nav {
+      background: #292929;
+      padding: 14px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 12px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 55px 15px;
+      background: #e9ded2;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 25px;
+    }
+
+    .product {
+      background: white;
+      width: 230px;
+      padding: 20px;
+      text-align: center;
+      border-radius: 12px;
+    }
+
+    .photo {
+      font-size: 65px;
+      background: #eee;
+      padding: 25px;
+      border-radius: 8px;
+    }
+
+    button {
+      background: #171717;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #171717;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>MY ONLINE STORE</h1>
+    <p>Your Fashion, Your Style</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>Welcome to Our Store!</h2>
+    <p>Discover Your Favourite Fashion</p>
+  </section>
+
+  <h2 style="text-align:center" id="products">
+    Our Products
+  </h2>
+
+  <section class="products">
+
+    <div class="product">
+      <div class="photo">👕</div>
+      <h3>Classic T-Shirt</h3>
+      <p>₹499</p>
+      <button>View Product</button>
+    </div>
+
+    <div class="product">
+      <div class="photo">👔</div>
+      <h3>Casual Shirt</h3>
+      <p>₹799</p>
+      <button>View Product</button>
+    </div>
+
+    <div class="product">
+      <div class="photo">👗</div>
+      <h3>Fashion Wear</h3>
+      <p>₹999</p>
+      <button>View Product</button>
+    </div>
+
+  </section>
+
+  <footer id="contact">
+    <h3>Contact My Online Store</h3>
+    <p>Thank you for visiting!</p>
+  </footer>
+
+</body>
+</html>
